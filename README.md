@@ -1,9 +1,11 @@
 # EX.No.-2.2 CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date :
+## Date : 30/11/2026
 
 ## AIM: 
 
-To create a 3Dmodel from the given isometric drawing using fusion 360 tool. 
+To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
+
+![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
 ## REQUIREMENTS:
 1. Autodesk fusion 360
@@ -11,102 +13,40 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## STEP-2:  Select the Sketch Plane
- Select the TOP (XY) Plane
+## PROCEDURE
+1. Open Fusion 360, draw the slotted base with two R18 outer arcs (56 mm center distance) and two Ø16 mm holes, then extrude it up by 8 mm.
 
-## STEP-3: Create a Sketch 
-1.  Select Sketch > Rectangle > Center Rectangle.
-2.  Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.  Click once to begin placing the rectangle.
-4.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
-5.  Select Sketch > Arc > Center point arc.
-6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
-7.  Type the Tab button and enter the values R 18mm
-8.  Select Sketch > circle > Center point circle.
-9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
-10. Type the Tab button and enter the values dia 16mm
-11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
+<img width="762" height="512" alt="Screenshot 2026-11-30 134856" src="https://github.com/user-attachments/assets/c3011bca-6a8b-4785-93ee-dbcb72327024" />
 
-## STEP-4: Extrude Sketch in XY Plane
-1.	Select Extrude.
-2.	Select the sketch.
-3.	Click again to place the value.
-4.	Type in the value of 8mm. 
-5.	Press ENTER to accept the value.
+2. Create a sketch on the top face of the base, draw a 40 mm × 10 mm rectangle, and extrude it upward by 32 mm.
 
-## STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
+<img width="1163" height="635" alt="Screenshot 2026-11-30 134918" src="https://github.com/user-attachments/assets/9db35025-953b-442b-8d2f-6c626d3e79bc" />
 
-## STEP-6: Select the Sketch Plane
-	Select the TOP SURFACE of the 3D block 
-  
-## STEP-7: Create a RECTANGLE 
-1.	Select Sketch > RECTANGLE  > CENTER RECTANGLE.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the RECTANGLE.
-4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
-5.	Click again to place the RECTANGLE.
-6.	Click Finish Sketch after completing.
+3. Draw this structure and then extrude it downward by 10 mm.
 
-## STEP-8:  Extrude RECTANGLE 
-1.	Select Extrude.
-2.	Select the Rectangle sketch.
-3.	Click again to place the value.
-4.	Type in the value of 32mm. 
-5.	Press ENTER to accept the value.
+<img width="897" height="583" alt="Screenshot 2026-11-30 134934" src="https://github.com/user-attachments/assets/0bd0a7d9-3b6a-4028-bc9f-3cd92884ed60" />
 
-## STEP-9: Create a TRIANGLE 
-1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the TRIANGLE.
-4.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
-5.	Click again to place the TRIANGLE.
-6.	Click Finish Sketch after completing.
+4. Draw this Ø30 mm outer ring profile on the top face and extrude it upward by 10 mm to form the cylindrical boss.
 
-## STEP-10:  Extrude TRIANGLE
-1.	Select Extrude.
-2.	Select the TRIANGLE sketch.
-3.	Click again to place the value.
-4.	Type in the value of 6mm in both direction option. 
-5.	Press ENTER to accept the value.
+<img width="857" height="682" alt="Screenshot 2026-11-30 135000" src="https://github.com/user-attachments/assets/065d72b3-ffda-42d5-a006-faafb0a7d3db" />
 
-## STEP-11: Create a PENTAGON 
-1.	Select Sketch > polygon > circumscribed polygon.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the polygon.
-4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
-5.	Click again to place the polygon.
-6.	Click Finish Sketch after completing.
+5. Construct an line on the mid-plane connecting the top edge of the vertical wall to the front edge of the base plate.
 
-## STEP-12: Extrude PENTAGON
-1.	Select Extrude.
-2.	Select the PENTAGON sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm. 
-5.	Press ENTER to accept the value.
+<img width="821" height="657" alt="Screenshot 2026-11-30 135040" src="https://github.com/user-attachments/assets/3ccfa879-40e1-4157-b999-b0e32f95c039" />
 
-## STEP-13: Create a CIRCLE 
-1.	Select Sketch > CIRCLE > CENTER CIRCLE.
-2.	Now hover over the origin (Pentagan end side) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the CIRCLE.
-4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
-5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
+6. Extrude it both sides to get the thickness of 12mm.
 
-## STEP-14:  Extrude CIRCLE 
-1.	Select Extrude.
-2.	Select the pentogan sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm on both side. 
-5.	Press ENTER to accept the value.
+<img width="762" height="637" alt="Screenshot 2026-11-30 135053" src="https://github.com/user-attachments/assets/65d7ee7f-b5c0-471f-8d08-52e9077ec0f9" />
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
+7. The Model is Completed , generate the 2D Drawing
+## Output:
 
-Output:
+<img width="762" height="637" alt="Screenshot 2026-11-30 135053" src="https://github.com/user-attachments/assets/3d01d3a4-d703-4753-ae07-9b39e301c790" />
 
-## RESULT: 
+## RESULT:
+
+<img width="1102" height="773" alt="Screenshot 2026-11-30 135309" src="https://github.com/user-attachments/assets/a5770677-cf93-460e-bfeb-3a9d4d76974d" />
+
 Thus, the 3D model is created from given isometric drawing.
 
 
